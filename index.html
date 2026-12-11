@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大疆极通 管理端 · 下载与升级</title>
+<style>
+  :root{--blue:#1056bc;--ink:#17263c;--muted:#66758a;--line:#e3eaf5;--bg:#f4f7fc}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px 56px}
+  header{background:linear-gradient(135deg,#0d2a52,#1056bc);color:#fff;padding:34px 16px 42px;text-align:center}
+  header .brand{font-size:13px;letter-spacing:.32em;opacity:.8}
+  header h1{margin:10px 0 6px;font-size:26px;letter-spacing:.02em}
+  header p{margin:0;opacity:.85;font-size:13px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:-26px;
+        box-shadow:0 10px 30px rgba(16,86,188,.10)}
+  .ver{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .ver strong{font-size:22px}
+  .tag{font-size:11px;padding:2px 8px;border-radius:999px;background:#e8f0ff;color:var(--blue);font-weight:600}
+  .meta{margin-top:6px;font-size:12px;color:var(--muted);word-break:break-all}
+  .btn{display:block;text-align:center;margin-top:16px;background:var(--blue);color:#fff;text-decoration:none;
+       padding:15px;border-radius:12px;font-size:16px;font-weight:700}
+  .btn.ghost{background:#fff;color:var(--blue);border:1.5px solid var(--blue);margin-top:10px}
+  .notes{margin-top:14px;font-size:13px;line-height:1.7;color:#33455c;background:#f7faff;border-radius:10px;padding:12px}
+  h2{font-size:15px;margin:26px 0 10px}
+  ol,ul{margin:0;padding-left:20px;font-size:13px;line-height:1.9;color:#33455c}
+  code{background:#eef3fb;border-radius:6px;padding:2px 6px;font-size:12px;word-break:break-all}
+  table{width:100%;border-collapse:collapse;font-size:12.5px;background:#fff;border-radius:12px;overflow:hidden}
+  th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line)}
+  th{background:#f7faff;color:var(--muted);font-weight:600}
+  footer{text-align:center;font-size:11px;color:var(--muted);margin-top:28px;line-height:1.8}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">大疆极通 · DJI JITONG</div>
+  <h1>管理端 下载与升级</h1>
+  <p>无人机配件仓库 / 维修 / 财务 一体管理</p>
+</header>
+
+<div class="wrap">
+  <div class="card" id="latest">
+    <div class="ver">
+      <strong id="vname">1.0.4</strong>
+      <span class="tag" id="vcode">build 5</span>
+      <span class="tag" id="vnew" hidden>最新</span>
+    </div>
+    <div class="meta" id="vmeta">67.5 MB · 发布 2026-12-12 03:02</div>
+    <div class="meta">SHA-256：<code id="vsha">44CFF858ADD3F41B1801E72EA18DB98C97B4636DB0332171DE44204C7A669DAA</code></div>
+    <a class="btn" id="dl" href="https://github.com/chengxiaozhang-code/jitong-admin-releases/releases/download/v1.0.4-b5/jitong-admin-5.apk">下载安装包（Android）</a>
+    <div class="notes" id="vnotes">接入云端业务数据库，装好即可登录；新增首次总管理员引导、注册与忘记密码；支持在线检查新版本</div>
+  </div>
+
+  <h2>安装 / 升级步骤</h2>
+  <ol>
+    <li>点上面的按钮下载 APK，浏览器提示「可能有害」时选「仍要下载」。</li>
+    <li>打开文件安装；覆盖安装会保留登录状态与配置，卸载重装需要重新登录。</li>
+    <li>第一次打开若显示「尚未连接业务数据库」，填 Supabase 项目网址和 anon public key，点「连接并继续」。</li>
+    <li>数据全部在服务器上，换手机或重装后用同一账号登录即可看到全部台账。</li>
+  </ol>
+
+  <h2>版本历史</h2>
+  <table>
+    <thead><tr><th>版本</th><th>发布时间</th><th>说明</th></tr></thead>
+    <tbody id="history"><tr><td>1.0.4 (b5)</td><td>2026-12-12 03:02</td><td>接入云端业务数据库，装好即可登录；新增首次总管理员引导、注册与忘记密码；支持在线检查新版本</td></tr>
+      <tr><td>1.0.3 (b4)</td><td>2026-12-12 02:58</td><td>接入云端业务数据库，装好即可登录；新增首次总管理员引导、注册与忘记密码；支持在线检查新版本</td></tr>
+      <tr><td>1.0.2 (b3)</td><td>2026-12-12 02:25</td><td>新增：注册新账号；忘记密码（邮箱验证码改密）；首任总管理员用初始口令初始化（011 脚本）；无角色账号改为明确的「账号待授权」页，可刷新权限。</td></tr>
+      <tr><td>1.0.1 (b2)</td><td>2026-12-12 01:56</td><td>新增「系统设置 → 版本与升级」：自动检查服务器登记的版本、一键打开下载页或直接下载安装包；「我的」显示真实版本号与构建号；交付说明、测试报告、发布方案同步更新。</td></tr></tbody>
+  </table>
+
+  <footer>
+    安装包由发布电脑签名后上传；同一签名可直接覆盖升级。<br>
+    数据存储：Supabase（Postgres + Storage）｜时区：界面 UTC+7（老挝）
+  </footer>
+</div>
+
+<script>
+function syncDownloadButton() {
+  var b = document.getElementById('dl');
+  var href = b.getAttribute('href') || '';
+  if (href === '' || href === '#') {
+    b.textContent = '下载地址待配置（管理员发布后自动生效）';
+    b.style.opacity = '.55';
+    b.style.pointerEvents = 'none';
+  } else {
+    b.textContent = '下载安装包（Android）';
+    b.style.opacity = '1';
+    b.style.pointerEvents = 'auto';
+  }
+}
+syncDownloadButton();
+// 页面上的值由发布脚本写入；若同目录有 latest.json，则以它为准刷新一次，方便手工改版本信息。
+fetch('latest.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(d => {
+  if (!d || !d.version_name) return;
+  document.getElementById('vname').textContent = d.version_name;
+  document.getElementById('vcode').textContent = 'build ' + d.version_code;
+  if (d.apk_url) document.getElementById('dl').href = d.apk_url;
+  if (d.sha256) document.getElementById('vsha').textContent = d.sha256;
+  var meta = [];
+  if (d.size_label) meta.push(d.size_label);
+  if (d.published_label) meta.push('发布 ' + d.published_label);
+  document.getElementById('vmeta').textContent = meta.join(' · ');
+  if (d.notes_html) document.getElementById('vnotes').innerHTML = d.notes_html;
+  syncDownloadButton();
+}).catch(function () {});
+</script>
+</body>
+</html>

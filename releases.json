@@ -1,0 +1,46 @@
+[
+  {
+    "version_code": 5,
+    "version_name": "1.0.4",
+    "apk_url": "https://github.com/chengxiaozhang-code/jitong-admin-releases/releases/download/v1.0.4-b5/jitong-admin-5.apk",
+    "page_url": "https://chengxiaozhang-code.github.io/jitong-admin-releases/",
+    "sha256": "44CFF858ADD3F41B1801E72EA18DB98C97B4636DB0332171DE44204C7A669DAA",
+    "size_bytes": 70738826,
+    "notes": "接入云端业务数据库，装好即可登录；新增首次总管理员引导、注册与忘记密码；支持在线检查新版本",
+    "published_at": "2026-12-11T20:02:28Z",
+    "published_label": "2026-12-12 03:02"
+  },
+  {
+    "version_code": 4,
+    "version_name": "1.0.3",
+    "apk_url": "",
+    "page_url": "",
+    "sha256": "C6E9B13EFF7F6C3687C778A8A4B7A3CE206ACE7D4FBBB8039E970671816638BB",
+    "size_bytes": 70738826,
+    "notes": "接入云端业务数据库，装好即可登录；新增首次总管理员引导、注册与忘记密码；支持在线检查新版本",
+    "published_at": "2026-12-11T19:58:41Z",
+    "published_label": "2026-12-12 02:58"
+  },
+  {
+    "version_code": 3,
+    "version_name": "1.0.2",
+    "apk_url": "",
+    "page_url": "",
+    "sha256": "C45D04870A3EEDC5DE7960FB60266940781DC84CF1F6FE293ED2E056BFB7E8FC",
+    "size_bytes": 70738826,
+    "notes": "新增：注册新账号；忘记密码（邮箱验证码改密）；首任总管理员用初始口令初始化（011 脚本）；无角色账号改为明确的「账号待授权」页，可刷新权限。",
+    "published_at": "2026-12-11T19:25:23Z",
+    "published_label": "2026-12-12 02:25"
+  },
+  {
+    "version_code": 2,
+    "version_name": "1.0.1",
+    "apk_url": "",
+    "page_url": "",
+    "sha256": "BFFA6EA35E8FA39DA9CDDD1D53FA3B00245B921A2E3331BE90C009B9BD9F1583",
+    "size_bytes": 70541834,
+    "notes": "新增「系统设置 → 版本与升级」：自动检查服务器登记的版本、一键打开下载页或直接下载安装包；「我的」显示真实版本号与构建号；交付说明、测试报告、发布方案同步更新。",
+    "published_at": "2026-12-11T18:56:47Z",
+    "published_label": "2026-12-12 01:56"
+  }
+]

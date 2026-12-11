@@ -1,12 +1,12 @@
 {
-  "version_code": 5,
-  "version_name": "1.0.4",
-  "apk_url": "https://github.com/chengxiaozhang-code/jitong-admin-releases/releases/download/v1.0.4-b5/jitong-admin-5.apk",
+  "version_code": 6,
+  "version_name": "1.0.5",
+  "apk_url": "https://github.com/chengxiaozhang-code/jitong-admin-releases/releases/download/v1.0.5-b6/jitong-admin-6.apk",
   "page_url": "https://chengxiaozhang-code.github.io/jitong-admin-releases/",
-  "sha256": "44CFF858ADD3F41B1801E72EA18DB98C97B4636DB0332171DE44204C7A669DAA",
-  "size_bytes": 70738826,
+  "sha256": "4D70A3248E68B586A7E045A497B6B1CAA8E55FC8C8906BF8C76D61076978B59B",
+  "size_bytes": 70755210,
   "size_label": "67.5 MB",
-  "notes": "接入云端业务数据库，装好即可登录；新增首次总管理员引导、注册与忘记密码；支持在线检查新版本",
-  "notes_html": "接入云端业务数据库，装好即可登录；新增首次总管理员引导、注册与忘记密码；支持在线检查新版本",
-  "published_label": "2026-12-12 03:02"
+  "notes": "入库/出库改成搜索多选一次加多行；单价按参考价带入可改；行内配件随时可换",
+  "notes_html": "入库/出库改成搜索多选一次加多行；单价按参考价带入可改；行内配件随时可换",
+  "published_label": "2026-12-12 04:50"
 }
